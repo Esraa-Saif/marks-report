@@ -1,0 +1,5 @@
+- Use Python 3.11 and the standard library only. No extra packages.
+- Run the script with: python marks_report.py marks.csv
+- Keep the script under 100 lines.
+- Follow SPEC.md exactly. Ask me before changing the spec.
+- Use synthetic data only. Never add real names, keys or passwords.
